@@ -1,6 +1,6 @@
 Welcome to the Disequilibrium-Linear-Production-Model wiki!
 
-- For information on how to install and run this software, please see the [README.md] file (https://github.com/alexbcreiner0/Modeling-Tools/blob/main/README.md)
+- For information on how to install and run this software, please see the [README.md](https://github.com/alexbcreiner0/Modeling-Tools/blob/main/README.md) file.
 - [Controls](https://github.com/alexbcreiner0/Creiner-Modeling-Tools/wiki/Controls)
 - [Editing and Creating Your Own Models](https://github.com/alexbcreiner0/Creiner-Modeling-Tools/wiki/Creating-Your-Own-Models-(Using-the-Tools))
 - [Information on built-in models](https://github.com/alexbcreiner0/Creiner-Modeling-Tools/wiki/Models):
