@@ -2,7 +2,7 @@ This one is just a little thing I made. It implements the [Morishima Reinvestmen
 
 Additionally, I added a couple of extra little features concerning the workforce:
 
-    The work force is constantly growing at a rate r times the current level of employment.
-    The work force is constantly shrinking at a rate of s times the current level of unemployment.
+- The work force is constantly growing at a rate r times the current level of employment.
+- The work force is constantly shrinking at a rate of s times the current level of unemployment.
 
 Thus the work force can grow if workers are being consistently employed, but will decay due to starvation and exposure if the unemployment is high. It is interesting to experiment and see just how irresponsible the system can get away with being before there is population collapse.
