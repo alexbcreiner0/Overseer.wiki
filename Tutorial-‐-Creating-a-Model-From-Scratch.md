@@ -2,7 +2,6 @@ This section will guide you through the process of creating your own models and 
 
 
 
-
 # Basic File Structure
 New models are creates inside of the models folder. The basic structure must look exactly like this:
 
