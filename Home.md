@@ -29,5 +29,7 @@ Welcome to the Wiki! This will just act as a unified portal to the documentation
 
 # Documentation On My Included Models
 [About My Models](https://github.com/alexbcreiner0/Overseer/blob/main/docs/My%20Models/About%20My%20Models.md)
+
 [Wright's Cross-Dual Disequilibrium Model](https://github.com/alexbcreiner0/Overseer/blob/main/docs/My%20Models/Models-%E2%80%90-Wright's-Cross%E2%80%90Dual-Disequilibrium-Model-(Three-Commodity).md)
+
 [Morishima's Reinvestment Schema Model](https://github.com/alexbcreiner0/Overseer/blob/main/docs/My%20Models/Models-%E2%80%90-Morishima's-Reinvestment-Schema-Model.md)
