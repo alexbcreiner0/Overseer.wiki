@@ -1,5 +1,6 @@
-Welcome to the Wiki! This will just act as a unified portal to the documentation files, which are found in the docs folder. The documentation is organized into sections:
+Welcome to the Wiki! This will just act as a unified portal to the documentation files, which are found in the docs folder. 
 
+# User Guide
 [1 - Quick-Start Tutorial: Building a Model from Scratch](https://github.com/alexbcreiner0/Overseer/blob/main/docs/1%20-%20Quick-Start%20Tutorial%20--%20Building%20a%20Model%20From%20Scratch.md)
 
 [2 - Controls and Keybindings](https://github.com/alexbcreiner0/Overseer/blob/main/docs/2%20-%20Controls%20and%20Keybindings.md)
@@ -25,3 +26,8 @@ Welcome to the Wiki! This will just act as a unified portal to the documentation
 [12 - Internal Operation and Efficiency](https://github.com/alexbcreiner0/Overseer/blob/main/docs/12%20-%20Internal%20Operation%20and%20Efficiency.md)
 
 [FAQ](https://github.com/alexbcreiner0/Overseer/blob/main/docs/FAQ.md)
+
+# Documentation On My Included Models
+[About My Models](https://github.com/alexbcreiner0/Overseer/blob/main/docs/My%20Models/About%20My%20Models.md)
+[Wright's Cross-Dual Disequilibrium Model](https://github.com/alexbcreiner0/Overseer/blob/main/docs/My%20Models/Models-%E2%80%90-Wright's-Cross%E2%80%90Dual-Disequilibrium-Model-(Three-Commodity).md)
+[Morishima's Reinvestment Schema Model](https://github.com/alexbcreiner0/Overseer/blob/main/docs/My%20Models/Models-%E2%80%90-Morishima's-Reinvestment-Schema-Model.md)
